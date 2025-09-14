@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote of the Day</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="quoteBox">
+      <span class="copyIcon" onclick="copyQuote()" title="Copy to clipboard">
+        📋
+      </span>
+
+      <h2>Quote Of The Day</h2>
+      <blockquote>Loading...</blockquote>
+      <span id="author">Loading...</span>
+      <div>
+        <button onclick="getQuote()">New Quote</button>
+        <button onclick="tweet()"><img src="OIP.webp" />Tweet</button>
+      </div>
+    </div>
+
+<script src="app.js"></script>
+  </body>
+</html>

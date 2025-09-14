@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Playfair Display", serif;
+}
+
+body{
+background: linear-gradient(135deg, #a2d2ff, #cdb4db);
+width: 100vw;
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+}
+
+.quoteBox{
+    position: relative;
+    background: #fff;
+    width: 700px;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 10px 5px rgba(0, 0, 0, 0.15);
+}
+
+.quoteBox h2{
+    font-size: 32px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+blockquote {
+  font-size: 1.5rem;
+  line-height: 1.4;
+  max-width: 90%;
+  margin: 0 auto;
+  word-wrap: break-word;
+}
+
+.quoteBox h2::after{
+    content: '';
+    width: 75px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgb(23, 124, 229);
+    position: absolute;
+    bottom: -10px;
+    right: 50%;
+    transform: translate(50%);
+}
+
+.quoteBox blockquote{
+    font-size: 26px;
+    min-height: 110px;
+}
+
+.quoteBox blockquote::before, .quoteBox blockquote::after{
+    content: '"';
+}
+
+#author{
+    display: block;
+    margin-top: 10px;
+    float: right;
+    position: relative;
+}
+
+#author::before{
+    content: '';
+    width: 20px;
+    height: 2px;
+    background: rgb(23, 124, 229);
+    position: absolute;
+    top: 50%;
+    left: -30px;
+}
+
+.quoteBox div{
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+   gap: 30px;
+
+}
+
+.quoteBox button{
+    background: rgb(23, 124, 229);
+    color: #fff;
+    font-style: normal;
+    border-radius: 25px;
+    border: 1px solid rgb(23, 124, 229);
+    width: 130px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.quoteBox button img{
+    width: 20px;
+    margin-right: 10px;
+}
+
+.quoteBox button:nth-child(2){
+    background: transparent;
+    color: #333;
+    
+}
+
+button:hover {
+  background: #5156e0;
+}
+
+.copyIcon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+  opacity: 0.6;
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 10;
+}
+
+.copyIcon:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
